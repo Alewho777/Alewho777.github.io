@@ -1,92 +1,54 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Bryan Flores",
+  title: "Junior Software Developer",
+  description: "Portafolio website de Bryan Flores",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "bryanflo980@gmail.com",
+    linkedin: "https://www.linkedin.com/in/bryan-alejandro-flores-morocho-4bb56a337?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    github: "https://github.com/Alewho777",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "Desarrollador de software junior con experiencia en desarrollo web, móvil, bases de datos y conocimientos de dockerización. Apasionado por crear soluciones innovadoras y eficientes. Busco oportunidades para crecer profesionalmente y contribuir a proyectos desafiantes.",
+  skills: ["Javascript", "React","Angular", "Java", "Desarrollo Web", "Bases de datos relacionales","WordPress","Metodologias Ágiles","AWS","MySQL","PostgresSQL","Astro", "Docker"],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "Administrador y Generador de Distributivos Académicos",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Aplicación web para gestionar y generar distributivos académicos de manera eficiente y con enfoque en la experiencia del usuario.",
+      link: "https://github.com/Alewho777/Gimnasio-Front",
+      skills: ["Angual","TypeScript", "Java Spring Boot", "Firebase", "MySQL", "Node.js"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Aplicacion de Gestión de Gimnasios",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
-    },
-    {
-      name: "ExtensionKit",
-      description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Aplicación web para la gestión integral de gimnasios, incluyendo administración de miembros, gestion de ventas de productos y control de pagos.",
+      link: "https://github.com/Alewho777/Gimnasio-Front",
+      skills: ["React","Vite", "TypeScript","Java Spring Boot","MySQL", "AWS"],
     },
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "Kamaytech S.A.S",
+      title: "Junior Software Developer",
+      dateRange: "abril 2024 - julio 2024",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
-      ],
-    },
-    {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
-      bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
-      ],
-    },
-    {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
-      bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "Creación de aplicacíon web para la gestión de una ERP",
+        "Diseño e implementación de interfaces de usuario responsivas",
+        "Trabajo en equipo utilizando metodologías ágiles",
       ],
     },
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
-      achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
-      ],
+      school: "Instituto Superior Universitario Tecnológico del Azuay",
+      degree: "Tecnólogo Superior en Desarrollo de Software",
+      dateRange: "2022 - 2024",
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
+      school: "Unidad Educativa San Joaquín",
+      degree: "Bachillerato General Unificado en Ciencias",
       dateRange: "2019",
-      achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
-      ],
     },
   ],
 };
