@@ -16,7 +16,7 @@ export const siteConfig = {
       name: "Administrador y Generador de Distributivos Académicos",
       description:
         "Aplicación web para gestionar y generar distributivos académicos de manera eficiente y con enfoque en la experiencia del usuario.",
-      link: "https://github.com/Alewho777/Gimnasio-Front",
+      link: "https://github.com/Alewho777/Front-GADI",
       skills: ["Angual","TypeScript", "Java Spring Boot", "Firebase", "MySQL", "Node.js"],
     },
     {
